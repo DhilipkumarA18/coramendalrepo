@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Enforce_Working_Hours_Scheduling</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    Date_of_Spray__c = TODAY(),  
+    HOUR(TIMEVALUE(NOW()+ (5.5 / 24))) &gt;= 18,
+    ISNEW() 
+)</errorConditionFormula>
+    <errorDisplayField>Date_of_Spray__c</errorDisplayField>
+    <errorMessage>Today&apos;s working hours are finished. Please select a future date.</errorMessage>
+</ValidationRule>

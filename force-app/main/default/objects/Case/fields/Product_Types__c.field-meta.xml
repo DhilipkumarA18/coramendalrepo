@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Types__c</fullName>
+    <label>Product Types</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Sub_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SND Product 3</fullName>
+                <default>false</default>
+                <label>SND Product 3</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : GROMOR - 12-32-16</fullName>
+                <default>false</default>
+                <label>Complex Fert : GROMOR - 12-32-16</label>
+            </value>
+            <value>
+                <fullName>Complex Fert :  Gromor 10-26-26</fullName>
+                <default>false</default>
+                <label>Complex Fert :  Gromor 10-26-26</label>
+            </value>
+            <value>
+                <fullName>Complex Fert :  Gromor 15-15-15-09</fullName>
+                <default>false</default>
+                <label>Complex Fert :  Gromor 15-15-15-09</label>
+            </value>
+            <value>
+                <fullName>Complex Fert :  GROMOR - 20:20:0:13</fullName>
+                <default>false</default>
+                <label>Complex Fert :  GROMOR - 20:20:0:13</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : Gromor 28-28-0</fullName>
+                <default>false</default>
+                <label>Complex Fert : Gromor 28-28-0</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : GROMOR ULTRA 10-26-26</fullName>
+                <default>false</default>
+                <label>Complex Fert : GROMOR ULTRA 10-26-26</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : GroShakti</fullName>
+                <default>false</default>
+                <label>Complex Fert : GroShakti</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : GroShakti Plus</fullName>
+                <default>false</default>
+                <label>Complex Fert : GroShakti Plus</label>
+            </value>
+            <value>
+                <fullName>Complex Fert :  GroSmart</fullName>
+                <default>false</default>
+                <label>Complex Fert :  GroSmart</label>
+            </value>
+            <value>
+                <fullName>Complex Fert : Paramfos</fullName>
+                <default>false</default>
+                <label>Complex Fert : Paramfos</label>
+            </value>
+            <value>
+                <fullName>Godavari Ultra DAP</fullName>
+                <default>false</default>
+                <label>Godavari Ultra DAP</label>
+            </value>
+            <value>
+                <fullName>Gromor _ Godavari DAP</fullName>
+                <default>false</default>
+                <label>Gromor _ Godavari DAP</label>
+            </value>
+            <value>
+                <fullName>MOP</fullName>
+                <default>false</default>
+                <label>MOP</label>
+            </value>
+            <value>
+                <fullName>SSP</fullName>
+                <default>false</default>
+                <label>SSP</label>
+            </value>
+            <value>
+                <fullName>Urea</fullName>
+                <default>false</default>
+                <label>Urea</label>
+            </value>
+            <value>
+                <fullName>Bio &amp; Organic</fullName>
+                <default>false</default>
+                <label>Bio &amp; Organic</label>
+            </value>
+            <value>
+                <fullName>Nano DAP</fullName>
+                <default>false</default>
+                <label>Nano DAP</label>
+            </value>
+            <value>
+                <fullName>Nano Urea</fullName>
+                <default>false</default>
+                <label>Nano Urea</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Fertilizers</fullName>
+                <default>false</default>
+                <label>Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Speciality Nutrients</fullName>
+                <default>false</default>
+                <label>Speciality Nutrients</label>
+            </value>
+            <value>
+                <fullName>Crop Protection Chemicals</fullName>
+                <default>false</default>
+                <label>Crop Protection Chemicals</label>
+            </value>
+            <value>
+                <fullName>Other Services</fullName>
+                <default>false</default>
+                <label>Other Services</label>
+            </value>
+            <value>
+                <fullName>Bentonite Sulphur and Variants</fullName>
+                <default>false</default>
+                <label>Bentonite Sulphur and Variants</label>
+            </value>
+            <value>
+                <fullName>WSF Foliar - Speciality fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Foliar - Speciality fertilizers</label>
+            </value>
+            <value>
+                <fullName>WSF Foliar - crop specific foliar fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Foliar - crop specific foliar fertilizers</label>
+            </value>
+            <value>
+                <fullName>WSF Folia- Generic foliar fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Folia- Generic foliar fertilizers</label>
+            </value>
+            <value>
+                <fullName>WSF Fertigation - Speciality fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Fertigation - Speciality fertilizers</label>
+            </value>
+            <value>
+                <fullName>WSF Fertigation - crop specific Fertigation fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Fertigation - crop specific Fertigation fertilizers</label>
+            </value>
+            <value>
+                <fullName>WSF Fertigation - Generic Fertigation fertilizers</fullName>
+                <default>false</default>
+                <label>WSF Fertigation - Generic Fertigation fertilizers</label>
+            </value>
+            <value>
+                <fullName>Micro nutrients and secondary nutrients</fullName>
+                <default>false</default>
+                <label>Micro nutrients and secondary nutrients</label>
+            </value>
+            <value>
+                <fullName>Insecticides</fullName>
+                <default>false</default>
+                <label>Insecticides</label>
+            </value>
+            <value>
+                <fullName>Fungisides</fullName>
+                <default>false</default>
+                <label>Fungisides</label>
+            </value>
+            <value>
+                <fullName>Herbisides</fullName>
+                <default>false</default>
+                <label>Herbisides</label>
+            </value>
+            <value>
+                <fullName>Plant Growth Regulators</fullName>
+                <default>false</default>
+                <label>Plant Growth Regulators</label>
+            </value>
+            <value>
+                <fullName>Drone Services</fullName>
+                <default>false</default>
+                <label>Drone Services</label>
+            </value>
+            <value>
+                <fullName>Nutriclinic Services</fullName>
+                <default>false</default>
+                <label>Nutriclinic Services</label>
+            </value>
+            <value>
+                <fullName>Advisory Services</fullName>
+                <default>false</default>
+                <label>Advisory Services</label>
+            </value>
+            <value>
+                <fullName>Satellite Crop Monitoring</fullName>
+                <default>false</default>
+                <label>Satellite Crop Monitoring</label>
+            </value>
+            <value>
+                <fullName>Field Device related</fullName>
+                <default>false</default>
+                <label>Field Device related</label>
+            </value>
+            <value>
+                <fullName>Discoloured Product</fullName>
+                <default>false</default>
+                <label>Discoloured Product</label>
+            </value>
+            <value>
+                <fullName>Packaging problems</fullName>
+                <default>false</default>
+                <label>Packaging problems</label>
+            </value>
+            <value>
+                <fullName>Problem in physical parameter</fullName>
+                <default>false</default>
+                <label>Problem in physical parameter</label>
+            </value>
+            <value>
+                <fullName>Short Weight</fullName>
+                <default>false</default>
+                <label>Short Weight</label>
+            </value>
+            <value>
+                <fullName>Floating post application</fullName>
+                <default>false</default>
+                <label>Floating post application</label>
+            </value>
+            <value>
+                <fullName>Foreign object</fullName>
+                <default>false</default>
+                <label>Foreign object</label>
+            </value>
+            <value>
+                <fullName>Failing in quality</fullName>
+                <default>false</default>
+                <label>Failing in quality</label>
+            </value>
+            <value>
+                <fullName>Failing in application (no result/minimal result)</fullName>
+                <default>false</default>
+                <label>Failing in application (no result/minimal result)</label>
+            </value>
+            <value>
+                <fullName>Sedimentation</fullName>
+                <default>false</default>
+                <label>Sedimentation</label>
+            </value>
+            <value>
+                <fullName>Expired Material</fullName>
+                <default>false</default>
+                <label>Expired Material</label>
+            </value>
+            <value>
+                <fullName>Solubility/Undissolved issue</fullName>
+                <default>false</default>
+                <label>Solubility/Undissolved issue</label>
+            </value>
+            <value>
+                <fullName>Crop Related</fullName>
+                <default>false</default>
+                <label>Crop Related</label>
+            </value>
+            <value>
+                <fullName>Granular size issue</fullName>
+                <default>false</default>
+                <label>Granular size issue</label>
+            </value>
+            <value>
+                <fullName>Payment related</fullName>
+                <default>false</default>
+                <label>Payment related</label>
+            </value>
+            <value>
+                <fullName>Incharge person related</fullName>
+                <default>false</default>
+                <label>Incharge person related</label>
+            </value>
+            <value>
+                <fullName>Service Process related</fullName>
+                <default>false</default>
+                <label>Service Process related</label>
+            </value>
+            <value>
+                <fullName>CPC Product 1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CPC Product 1</label>
+            </value>
+            <value>
+                <fullName>CPC Product 2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CPC Product 2</label>
+            </value>
+            <value>
+                <fullName>CPC Product 3</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CPC Product 3</label>
+            </value>
+            <value>
+                <fullName>Fertilizer Product 1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fertilizer Product 1</label>
+            </value>
+            <value>
+                <fullName>Fertilizer Product 2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fertilizer Product 2</label>
+            </value>
+            <value>
+                <fullName>Fertilizer Product 3</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fertilizer Product 3</label>
+            </value>
+            <value>
+                <fullName>SND Product 1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SND Product 1</label>
+            </value>
+            <value>
+                <fullName>SND Product 2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SND Product 2</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : GROMOR - 12-32-16</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert :  Gromor 10-26-26</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert :  Gromor 15-15-15-09</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert :  GROMOR - 20:20:0:13</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : Gromor 28-28-0</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : GROMOR ULTRA 10-26-26</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : GroShakti</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : GroShakti Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert :  GroSmart</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Complex Fert : Paramfos</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Godavari Ultra DAP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Gromor _ Godavari DAP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>MOP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>SSP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Urea</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Bio &amp; Organic</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Nano DAP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <valueName>Nano Urea</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizer Product</controllingFieldValue>
+            <controllingFieldValue>CPC Product</controllingFieldValue>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPC Product</controllingFieldValue>
+            <valueName>Insecticides</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPC Product</controllingFieldValue>
+            <valueName>Fungisides</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPC Product</controllingFieldValue>
+            <valueName>Herbisides</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>CPC Product</controllingFieldValue>
+            <valueName>Plant Growth Regulators</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>Bentonite Sulphur and Variants</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Foliar - Speciality fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Foliar - crop specific foliar fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Folia- Generic foliar fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Fertigation - Speciality fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Fertigation - crop specific Fertigation fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>WSF Fertigation - Generic Fertigation fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>SND Product</controllingFieldValue>
+            <valueName>Micro nutrients and secondary nutrients</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Retail_Product_Group</controllingFieldValue>
+            <valueName>Fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Retail_Product_Group</controllingFieldValue>
+            <valueName>Speciality Nutrients</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Retail_Product_Group</controllingFieldValue>
+            <valueName>Crop Protection Chemicals</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Retail_Product_Group</controllingFieldValue>
+            <valueName>Other Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Drone Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Nutriclinic Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Advisory Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Satellite Crop Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services Groups</controllingFieldValue>
+            <valueName>Field Device related</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

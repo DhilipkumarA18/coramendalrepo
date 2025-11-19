@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Service_Details__c</fullName>
+    <label>Sub Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Nature_of_Problem__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Scheme related / credit note</fullName>
+                <default>false</default>
+                <label>Scheme related / credit note</label>
+            </value>
+            <value>
+                <fullName>Account statement</fullName>
+                <default>false</default>
+                <label>Account statement</label>
+            </value>
+            <value>
+                <fullName>Differences in balance</fullName>
+                <default>false</default>
+                <label>Differences in balance</label>
+            </value>
+            <value>
+                <fullName>TDS/TCS certificate</fullName>
+                <default>false</default>
+                <label>TDS/TCS certificate</label>
+            </value>
+            <value>
+                <fullName>Debit note</fullName>
+                <default>false</default>
+                <label>Debit note</label>
+            </value>
+            <value>
+                <fullName>Pricing related issue</fullName>
+                <default>false</default>
+                <label>Pricing related issue</label>
+            </value>
+            <value>
+                <fullName>Product availability</fullName>
+                <default>false</default>
+                <label>Product availability</label>
+            </value>
+            <value>
+                <fullName>Market issues</fullName>
+                <default>false</default>
+                <label>Market issues</label>
+            </value>
+            <value>
+                <fullName>Ship to party</fullName>
+                <default>false</default>
+                <label>Ship to party</label>
+            </value>
+            <value>
+                <fullName>Material not received</fullName>
+                <default>false</default>
+                <label>Material not received</label>
+            </value>
+            <value>
+                <fullName>Order dispatch</fullName>
+                <default>false</default>
+                <label>Order dispatch</label>
+            </value>
+            <value>
+                <fullName>Sample Failure</fullName>
+                <default>false</default>
+                <label>Sample Failure</label>
+            </value>
+            <value>
+                <fullName>Quality related</fullName>
+                <default>false</default>
+                <label>Quality related</label>
+            </value>
+            <value>
+                <fullName>Short Delivery</fullName>
+                <default>false</default>
+                <label>Short Delivery</label>
+            </value>
+            <value>
+                <fullName>Leakage and Damaged Material</fullName>
+                <default>false</default>
+                <label>Leakage and Damaged Material</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <controllingFieldValue>Agronomy</controllingFieldValue>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <controllingFieldValue>Technical</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Ship to party</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Material not received</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Order dispatch</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Sample Failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Short Delivery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Logistics</controllingFieldValue>
+            <valueName>Leakage and Damaged Material</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Pricing related issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Product availability</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Marketing</controllingFieldValue>
+            <valueName>Market issues</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Agronomy</controllingFieldValue>
+            <valueName>Quality related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Scheme related / credit note</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Account statement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Differences in balance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>TDS/TCS certificate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Finance</controllingFieldValue>
+            <valueName>Debit note</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

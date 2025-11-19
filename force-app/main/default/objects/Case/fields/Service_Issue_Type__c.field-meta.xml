@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Issue_Type__c</fullName>
+    <label>Service Issue Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Service_Sub_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Packing Issue</fullName>
+                <default>false</default>
+                <label>Packing Issue</label>
+            </value>
+            <value>
+                <fullName>Quality Issue</fullName>
+                <default>false</default>
+                <label>Quality Issue</label>
+            </value>
+            <value>
+                <fullName>Other Issue</fullName>
+                <default>false</default>
+                <label>Other Issue</label>
+            </value>
+            <value>
+                <fullName>Payment Related</fullName>
+                <default>false</default>
+                <label>Payment Related</label>
+            </value>
+            <value>
+                <fullName>Incharge Person Related</fullName>
+                <default>false</default>
+                <label>Incharge Person Related</label>
+            </value>
+            <value>
+                <fullName>Service Process Related</fullName>
+                <default>false</default>
+                <label>Service Process Related</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Specialty Nutrients</controllingFieldValue>
+            <controllingFieldValue>Organic Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Bio Procuts</controllingFieldValue>
+            <controllingFieldValue>Nano Fertilizers</controllingFieldValue>
+            <valueName>Packing Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Specialty Nutrients</controllingFieldValue>
+            <controllingFieldValue>Organic Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Bio Procuts</controllingFieldValue>
+            <controllingFieldValue>Nano Fertilizers</controllingFieldValue>
+            <valueName>Quality Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Specialty Nutrients</controllingFieldValue>
+            <controllingFieldValue>Organic Fertilizers</controllingFieldValue>
+            <controllingFieldValue>Bio Procuts</controllingFieldValue>
+            <controllingFieldValue>Nano Fertilizers</controllingFieldValue>
+            <valueName>Other Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone</controllingFieldValue>
+            <controllingFieldValue>NutriClinic</controllingFieldValue>
+            <controllingFieldValue>Crop Monitoring</controllingFieldValue>
+            <valueName>Payment Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone</controllingFieldValue>
+            <controllingFieldValue>NutriClinic</controllingFieldValue>
+            <controllingFieldValue>Crop Monitoring</controllingFieldValue>
+            <valueName>Incharge Person Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone</controllingFieldValue>
+            <controllingFieldValue>NutriClinic</controllingFieldValue>
+            <controllingFieldValue>Crop Monitoring</controllingFieldValue>
+            <valueName>Service Process Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone</controllingFieldValue>
+            <controllingFieldValue>NutriClinic</controllingFieldValue>
+            <controllingFieldValue>Crop Monitoring</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

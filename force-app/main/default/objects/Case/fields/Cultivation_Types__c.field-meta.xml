@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cultivation_Types__c</fullName>
+    <label>Cultivation Types</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type_of_Crop__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Kharif Season</fullName>
+                <default>false</default>
+                <label>Kharif Season</label>
+            </value>
+            <value>
+                <fullName>Rabi Season</fullName>
+                <default>false</default>
+                <label>Rabi Season</label>
+            </value>
+            <value>
+                <fullName>Summer Season</fullName>
+                <default>false</default>
+                <label>Summer Season</label>
+            </value>
+            <value>
+                <fullName>Fruits</fullName>
+                <default>false</default>
+                <label>Fruits</label>
+            </value>
+            <value>
+                <fullName>Vegetables</fullName>
+                <default>false</default>
+                <label>Vegetables</label>
+            </value>
+            <value>
+                <fullName>Plantation crops</fullName>
+                <default>false</default>
+                <label>Plantation crops</label>
+            </value>
+            <value>
+                <fullName>Spices</fullName>
+                <default>false</default>
+                <label>Spices</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Seasonal</controllingFieldValue>
+            <valueName>Kharif Season</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Seasonal</controllingFieldValue>
+            <valueName>Rabi Season</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Seasonal</controllingFieldValue>
+            <valueName>Summer Season</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Horticultural</controllingFieldValue>
+            <valueName>Fruits</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Horticultural</controllingFieldValue>
+            <valueName>Vegetables</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Horticultural</controllingFieldValue>
+            <valueName>Plantation crops</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Horticultural</controllingFieldValue>
+            <valueName>Spices</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

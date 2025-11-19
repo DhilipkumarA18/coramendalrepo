@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Service_Request_Type_and_Type</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(
+    AND(
+        ISPICKVAL(Service_Request_Type__c, &quot;NutriClinic Services&quot;),
+        NOT(
+            ISPICKVAL(Type, &quot;Soil Test&quot;) ||
+            ISPICKVAL(Type, &quot;Water Test&quot;) ||
+            ISPICKVAL(Type, &quot;Leaf Test&quot;) ||
+            ISPICKVAL(Type, &quot;Request Field Visit&quot;) ||
+            ISPICKVAL(Type, &quot;Request for Demo&quot;)
+        )
+    ),
+    AND(
+        ISPICKVAL(Service_Request_Type__c, &quot;Satellite Monitoring Services&quot;),
+        NOT(
+            ISPICKVAL(Type, &quot;Basic Plan&quot;) ||
+            ISPICKVAL(Type, &quot;Premium Plan&quot;)
+        )
+    ),
+    AND(
+        ISPICKVAL(Service_Request_Type__c, &quot;Corp Advisory Services&quot;),
+        NOT(
+            ISPICKVAL(Type, &quot;One Time Advisory&quot;) ||
+            ISPICKVAL(Type, &quot;Complete Crop Care&quot;) ||
+            ISPICKVAL(Type, &quot;Online Consultation&quot;)
+        )
+    )
+    
+)</errorConditionFormula>
+    <errorDisplayField>Type</errorDisplayField>
+    <errorMessage>The selected Type is not valid for the chosen Service Request Type. Please select a valid Type.</errorMessage>
+</ValidationRule>

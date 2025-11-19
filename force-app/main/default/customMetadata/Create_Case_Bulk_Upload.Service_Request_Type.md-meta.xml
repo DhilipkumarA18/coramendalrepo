@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Service Request Type</label>
+    <protected>false</protected>
+    <values>
+        <field>Case_Record_Type_Name__c</field>
+        <value xsi:type="xsd:string">Drone_Service,Crop_Advisory,NutriClinic_Service,Satellite_Monitoring</value>
+    </values>
+    <values>
+        <field>Column_Number__c</field>
+        <value xsi:type="xsd:double">4.0</value>
+    </values>
+    <values>
+        <field>Controlling_Field__c</field>
+        <value xsi:type="xsd:string">Service_Request_Type__c</value>
+    </values>
+    <values>
+        <field>Dependent_Field__c</field>
+        <value xsi:type="xsd:string">Service_Type__c</value>
+    </values>
+    <values>
+        <field>Field_Api_Name__c</field>
+        <value xsi:type="xsd:string">Service_Request_Type__c</value>
+    </values>
+    <values>
+        <field>Help_Text__c</field>
+        <value xsi:type="xsd:string">Select the appropriate service request type</value>
+    </values>
+    <values>
+        <field>IsRequired__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>Object_API_Name__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Type__c</field>
+        <value xsi:type="xsd:string">Picklist</value>
+    </values>
+</CustomMetadata>

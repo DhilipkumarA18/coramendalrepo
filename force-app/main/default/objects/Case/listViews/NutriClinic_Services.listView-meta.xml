@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NutriClinic_Services</fullName>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>Service_Type__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>Select_Crop__c</columns>
+    <columns>NutriConnect_App_Id__c</columns>
+    <columns>NAME</columns>
+    <columns>CASES.LAST_UPDATE_DATE_ONLY</columns>
+    <columns>CASES.SUBJECT</columns>
+    <columns>CASES.STATUS</columns>
+    <columns>CASES.PRIORITY</columns>
+    <columns>CASES.CREATED_DATE</columns>
+    <columns>CORE.USERS.ALIAS</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Service_Request_Type__c</field>
+        <operation>equals</operation>
+        <value>NutriClinic Services</value>
+    </filters>
+    <label>My NutriClinic Services</label>
+    <sharedTo>
+        <roleAndSubordinatesInternal>Nutriclinic_Executive</roleAndSubordinatesInternal>
+    </sharedTo>
+</ListView>

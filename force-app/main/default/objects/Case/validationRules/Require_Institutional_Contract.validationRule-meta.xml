@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Institutional_Contract</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISPICKVAL(Case_Type__c, &quot;Institutional Order&quot;) &amp;&amp; ISBLANK(Institutional_Contract__c) &amp;&amp;
+$RecordType.DeveloperName = &quot;Drone_Service&quot;</errorConditionFormula>
+    <errorDisplayField>Institutional_Contract__c</errorDisplayField>
+    <errorMessage>Institutional Contract is required when Case Type is &apos;Institutional Order&apos;.</errorMessage>
+</ValidationRule>

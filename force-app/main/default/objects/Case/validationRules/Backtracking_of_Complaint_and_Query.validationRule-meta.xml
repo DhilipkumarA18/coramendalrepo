@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Backtracking_of_Complaint_and_Query</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+RecordType.DeveloperName = &quot;NutriConnect_Complaint_and_Query&quot;,
+ISCHANGED(Status),
+NOT(
+OR(
+/* Valid Forward Transitions */
+AND(ISPICKVAL(PRIORVALUE(Status), &quot;Created&quot;), ISPICKVAL(Status, &quot;Assigned&quot;)),
+
+AND(ISPICKVAL(PRIORVALUE(Status), &quot;Assigned&quot;), OR(
+ISPICKVAL(Status, &quot;In Progress&quot;),
+ISPICKVAL(Status, &quot;Rejected&quot;),
+ISPICKVAL(Status, &quot;Closed-Resolved&quot;)
+)),
+
+AND(ISPICKVAL(PRIORVALUE(Status), &quot;In Progress&quot;), OR(
+ISPICKVAL(Status, &quot;Awaiting Information&quot;),
+ISPICKVAL(Status, &quot;Rejected&quot;),
+ISPICKVAL(Status, &quot;Closed-Resolved&quot;)
+)),
+
+AND(ISPICKVAL(PRIORVALUE(Status), &quot;Awaiting Information&quot;), OR(
+ISPICKVAL(Status, &quot;Rejected&quot;),
+ISPICKVAL(Status, &quot;Closed-Resolved&quot;)
+))
+)
+)
+)</errorConditionFormula>
+    <errorMessage>You cannot move the case status backward. Please follow the allowed status transitions.</errorMessage>
+</ValidationRule>

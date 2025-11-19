@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Request_Type__c</fullName>
+    <label>Service Request Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>None</fullName>
+                <default>true</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Crop Advisory Services</fullName>
+                <default>false</default>
+                <label>Crop Advisory Services</label>
+            </value>
+            <value>
+                <fullName>Drone Services</fullName>
+                <default>false</default>
+                <label>Drone Services</label>
+            </value>
+            <value>
+                <fullName>Complaints</fullName>
+                <default>false</default>
+                <label>Complaints</label>
+            </value>
+            <value>
+                <fullName>Query</fullName>
+                <default>false</default>
+                <label>Query</label>
+            </value>
+            <value>
+                <fullName>Satellite Monitoring Services</fullName>
+                <default>false</default>
+                <label>Satellite Monitoring Services</label>
+            </value>
+            <value>
+                <fullName>NutriClinic Services</fullName>
+                <default>false</default>
+                <label>NutriClinic Services</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

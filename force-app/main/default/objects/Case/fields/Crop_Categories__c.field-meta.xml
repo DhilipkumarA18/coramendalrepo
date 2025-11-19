@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Crop_Categories__c</fullName>
+    <label>Crop Categories</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Cultivation_Types__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cereals</fullName>
+                <default>false</default>
+                <label>Cereals</label>
+            </value>
+            <value>
+                <fullName>Pulses</fullName>
+                <default>false</default>
+                <label>Pulses</label>
+            </value>
+            <value>
+                <fullName>Oilseeds</fullName>
+                <default>false</default>
+                <label>Oilseeds</label>
+            </value>
+            <value>
+                <fullName>Vegetables</fullName>
+                <default>false</default>
+                <label>Vegetables</label>
+            </value>
+            <value>
+                <fullName>Fruits</fullName>
+                <default>false</default>
+                <label>Fruits</label>
+            </value>
+            <value>
+                <fullName>Plantation Crops</fullName>
+                <default>false</default>
+                <label>Plantation Crops</label>
+            </value>
+            <value>
+                <fullName>Spices</fullName>
+                <default>false</default>
+                <label>Spices</label>
+            </value>
+            <value>
+                <fullName>Summer Season</fullName>
+                <default>false</default>
+                <label>Summer Season</label>
+            </value>
+            <value>
+                <fullName>Cereals-Kharif</fullName>
+                <default>false</default>
+                <label>Cereals-Kharif</label>
+            </value>
+            <value>
+                <fullName>Cereals-Rabi</fullName>
+                <default>false</default>
+                <label>Cereals-Rabi</label>
+            </value>
+            <value>
+                <fullName>Pulses-Kharif</fullName>
+                <default>false</default>
+                <label>Pulses-Kharif</label>
+            </value>
+            <value>
+                <fullName>Pulses-Rabi</fullName>
+                <default>false</default>
+                <label>Pulses-Rabi</label>
+            </value>
+            <value>
+                <fullName>Oilseeds-Kharif</fullName>
+                <default>false</default>
+                <label>Oilseeds-Kharif</label>
+            </value>
+            <value>
+                <fullName>Oilseeds-Rabi</fullName>
+                <default>false</default>
+                <label>Oilseeds-Rabi</label>
+            </value>
+            <value>
+                <fullName>Vegetables-Horticultural</fullName>
+                <default>false</default>
+                <label>Vegetables-Horticultural</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Kharif Season</controllingFieldValue>
+            <controllingFieldValue>Rabi Season</controllingFieldValue>
+            <valueName>Vegetables</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Kharif Season</controllingFieldValue>
+            <valueName>Cereals-Kharif</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Kharif Season</controllingFieldValue>
+            <valueName>Pulses-Kharif</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Kharif Season</controllingFieldValue>
+            <valueName>Oilseeds-Kharif</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rabi Season</controllingFieldValue>
+            <valueName>Cereals-Rabi</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rabi Season</controllingFieldValue>
+            <valueName>Pulses-Rabi</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rabi Season</controllingFieldValue>
+            <valueName>Oilseeds-Rabi</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Summer Season</controllingFieldValue>
+            <valueName>Summer Season</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fruits</controllingFieldValue>
+            <valueName>Fruits</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vegetables</controllingFieldValue>
+            <valueName>Vegetables-Horticultural</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Plantation crops</controllingFieldValue>
+            <valueName>Plantation Crops</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Spices</controllingFieldValue>
+            <valueName>Spices</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Concern__c</fullName>
+    <label>Concern</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Service_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Disease/Pest Attack</fullName>
+                <default>false</default>
+                <label>Disease/Pest Attack</label>
+            </value>
+            <value>
+                <fullName>Viral Attack</fullName>
+                <default>false</default>
+                <label>Viral Attack</label>
+            </value>
+            <value>
+                <fullName>Nutrient deficiency</fullName>
+                <default>false</default>
+                <label>Nutrient deficiency</label>
+            </value>
+            <value>
+                <fullName>Agronomy issues</fullName>
+                <default>false</default>
+                <label>Agronomy issues</label>
+            </value>
+            <value>
+                <fullName>General information</fullName>
+                <default>false</default>
+                <label>General information</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Request Field Visit</controllingFieldValue>
+            <valueName>Disease/Pest Attack</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Request Field Visit</controllingFieldValue>
+            <valueName>Viral Attack</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Request Field Visit</controllingFieldValue>
+            <valueName>Nutrient deficiency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Request Field Visit</controllingFieldValue>
+            <valueName>Agronomy issues</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Request Field Visit</controllingFieldValue>
+            <valueName>General information</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

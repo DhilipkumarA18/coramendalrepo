@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Case_Template</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case Template</shortDescription>
+        <value>https://coromandelinternationallimited2--fsldev.sandbox.my.salesforce.com/sfc/p/Im000000H0u3/a/Bh000000Rrmb/XXHkPe2Y7yX0itMq12nYq5phWwXTdVA.LYWxTNulKh4</value>
+    </labels>
+    <labels>
+        <fullName>Drone_Template</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Drone Template</shortDescription>
+        <value>https://coromandelinternationallimited2--fsldev.sandbox.my.salesforce.com/sfc/p/Im000000H0u3/a/Bh000000UCmv/wsBFIRO1BJKpW60pDtdUBUUscaaVk5ODeOWcmoH161M</value>
+    </labels>
+    <labels>
+        <fullName>NutriClinic_Template</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NutriClinic Template</shortDescription>
+        <value>https://coromandelinternationallimited2--fsldev.sandbox.my.salesforce.com/sfc/p/Im000000H0u3/a/Bh000000RrjN/F7stI5fp_XR7Y4GlPpeeIF5IJ4r_lgRw9brB0C34BHM</value>
+    </labels>
+</CustomLabels>

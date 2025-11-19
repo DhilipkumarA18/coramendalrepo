@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Type__c</fullName>
+    <label>Service Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Service_Request_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Soil Test</fullName>
+                <default>false</default>
+                <label>Soil Test</label>
+            </value>
+            <value>
+                <fullName>Water Test</fullName>
+                <default>false</default>
+                <label>Water Test</label>
+            </value>
+            <value>
+                <fullName>Leaf Test</fullName>
+                <default>false</default>
+                <label>Leaf Test</label>
+            </value>
+            <value>
+                <fullName>Request Field Visit</fullName>
+                <default>false</default>
+                <label>Request Field Visit</label>
+            </value>
+            <value>
+                <fullName>Request for Demo</fullName>
+                <default>false</default>
+                <label>Request for Demo</label>
+            </value>
+            <value>
+                <fullName>Basic Plan</fullName>
+                <default>false</default>
+                <label>Basic Plan</label>
+            </value>
+            <value>
+                <fullName>Premium Plan</fullName>
+                <default>false</default>
+                <label>Premium Plan</label>
+            </value>
+            <value>
+                <fullName>One Time Advisory</fullName>
+                <default>false</default>
+                <label>One Time Advisory</label>
+            </value>
+            <value>
+                <fullName>Complete Crop Care</fullName>
+                <default>false</default>
+                <label>Complete Crop Care</label>
+            </value>
+            <value>
+                <fullName>Online Consultation</fullName>
+                <default>false</default>
+                <label>Online Consultation</label>
+            </value>
+            <value>
+                <fullName>Drone Service</fullName>
+                <default>false</default>
+                <label>Drone Service</label>
+            </value>
+            <value>
+                <fullName>Drone Service with Products</fullName>
+                <default>false</default>
+                <label>Drone Service with Products</label>
+            </value>
+            <value>
+                <fullName>Drone Maintenance</fullName>
+                <default>false</default>
+                <label>Drone Maintenance</label>
+            </value>
+            <value>
+                <fullName>Asset Complaint</fullName>
+                <default>false</default>
+                <label>Asset Complaint</label>
+            </value>
+            <value>
+                <fullName>Product Related</fullName>
+                <default>false</default>
+                <label>Product Related</label>
+            </value>
+            <value>
+                <fullName>Service Related</fullName>
+                <default>false</default>
+                <label>Service Related</label>
+            </value>
+            <value>
+                <fullName>Other Issues</fullName>
+                <default>false</default>
+                <label>Other Issues</label>
+            </value>
+            <value>
+                <fullName>Query</fullName>
+                <default>false</default>
+                <label>Query</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Query</controllingFieldValue>
+            <valueName>Query</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Satellite Monitoring Services</controllingFieldValue>
+            <valueName>Basic Plan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Satellite Monitoring Services</controllingFieldValue>
+            <valueName>Premium Plan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NutriClinic Services</controllingFieldValue>
+            <valueName>Soil Test</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NutriClinic Services</controllingFieldValue>
+            <valueName>Water Test</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NutriClinic Services</controllingFieldValue>
+            <valueName>Leaf Test</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NutriClinic Services</controllingFieldValue>
+            <valueName>Request Field Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>NutriClinic Services</controllingFieldValue>
+            <valueName>Request for Demo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Crop Advisory Services</controllingFieldValue>
+            <valueName>One Time Advisory</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Crop Advisory Services</controllingFieldValue>
+            <valueName>Complete Crop Care</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Crop Advisory Services</controllingFieldValue>
+            <valueName>Online Consultation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>None</controllingFieldValue>
+            <valueName>Drone Maintenance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>None</controllingFieldValue>
+            <valueName>Asset Complaint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone Services</controllingFieldValue>
+            <valueName>Drone Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone Services</controllingFieldValue>
+            <valueName>Drone Service with Products</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaints</controllingFieldValue>
+            <valueName>Product Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaints</controllingFieldValue>
+            <valueName>Service Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Complaints</controllingFieldValue>
+            <valueName>Other Issues</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

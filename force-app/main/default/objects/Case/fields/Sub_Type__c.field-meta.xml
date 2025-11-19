@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Type__c</fullName>
+    <label>Sub Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Fertilizer Product</fullName>
+                <default>false</default>
+                <label>Fertilizer Product</label>
+            </value>
+            <value>
+                <fullName>CPC Product</fullName>
+                <default>false</default>
+                <label>CPC Product</label>
+            </value>
+            <value>
+                <fullName>SND Product</fullName>
+                <default>false</default>
+                <label>SND Product</label>
+            </value>
+            <value>
+                <fullName>Retail_Product_Group</fullName>
+                <default>false</default>
+                <label>Retail Product Group</label>
+            </value>
+            <value>
+                <fullName>Services Groups</fullName>
+                <default>false</default>
+                <label>Services Groups</label>
+            </value>
+            <value>
+                <fullName>Bio Procuts</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bio Procuts</label>
+            </value>
+            <value>
+                <fullName>Crop Monitoring</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Crop Monitoring</label>
+            </value>
+            <value>
+                <fullName>Drone</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Drone</label>
+            </value>
+            <value>
+                <fullName>Fertilizers</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Nano Fertilizers</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Nano Fertilizers</label>
+            </value>
+            <value>
+                <fullName>NutriClinic</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>NutriClinic</label>
+            </value>
+            <value>
+                <fullName>Organic Fertilizers</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Organic Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Specialty Nutrients</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Specialty Nutrients</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Fertilizer Product</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>CPC Product</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>SND Product</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Retail_Product_Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services</controllingFieldValue>
+            <valueName>Services Groups</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

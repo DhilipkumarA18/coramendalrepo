@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>manufactured_plant_by__c</fullName>
+    <label>manufactured plant by</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>C</fullName>
+                <default>false</default>
+                <label>C</label>
+            </value>
+            <value>
+                <fullName>CFVZ-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>CFVZ-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>CGYP-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>CGYP-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>CSUL-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>CSUL-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>CVOM-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>CVOM-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FDEW-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FDEW-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FENN-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>FENN-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>FEOM-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>FEOM-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>FESP-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FESP-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FHPT-M/S COROMANDEL INTERNATIONAL LIMITE</fullName>
+                <default>false</default>
+                <label>FHPT-M/S COROMANDEL INTERNATIONAL LIMITE</label>
+            </value>
+            <value>
+                <fullName>FJKQ-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FJKQ-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FKOT-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>FKOT-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>FNIM-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FNIM-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FPAL-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FPAL-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FRPT-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FRPT-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FSRB-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FSRB-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FUDR-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FUDR-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FVDA-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FVDA-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>FVOM-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>FVOM-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>KGKD-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>KGKD-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>KKOM-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>KKOM-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>KNAN-KAKINADA NANO PLANT</fullName>
+                <default>false</default>
+                <label>KNAN-KAKINADA NANO PLANT</label>
+            </value>
+            <value>
+                <fullName>KSUL-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>KSUL-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>PANK-Ankleshwar Plant</fullName>
+                <default>false</default>
+                <label>PANK-Ankleshwar Plant</label>
+            </value>
+            <value>
+                <fullName>PAP1-POORVI FARM TECH PVT LTD</fullName>
+                <default>false</default>
+                <label>PAP1-POORVI FARM TECH PVT LTD</label>
+            </value>
+            <value>
+                <fullName>PAWH-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PAWH-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>PBAY-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>PBAY-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>PBRH-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PBRH-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>PDHJ-Dahej Plant</fullName>
+                <default>false</default>
+                <label>PDHJ-Dahej Plant</label>
+            </value>
+            <value>
+                <fullName>PGUJ-GSP CROP SCIENCE Pvt. LTD.-UNIT-1</fullName>
+                <default>false</default>
+                <label>PGUJ-GSP CROP SCIENCE Pvt. LTD.-UNIT-1</label>
+            </value>
+            <value>
+                <fullName>PHAL-BARODA AGRO CHEMICALS LIMITED</fullName>
+                <default>false</default>
+                <label>PHAL-BARODA AGRO CHEMICALS LIMITED</label>
+            </value>
+            <value>
+                <fullName>PHR1-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PHR1-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>PHYD-VANTECH CHEMICALS</fullName>
+                <default>false</default>
+                <label>PHYD-VANTECH CHEMICALS</label>
+            </value>
+            <value>
+                <fullName>PJA1-COROMANDEL-JAMMU (PORT)</fullName>
+                <default>false</default>
+                <label>PJA1-COROMANDEL-JAMMU (PORT)</label>
+            </value>
+            <value>
+                <fullName>PJAM-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>PJAM-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>PJAP-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PJAP-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>PJK1-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PJK1-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>PRPT-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>PRPT-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>PSGM-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>PSGM-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+            <value>
+                <fullName>PSTW-COROMANDEL INTERNATIONAL LTD</fullName>
+                <default>false</default>
+                <label>PSTW-COROMANDEL INTERNATIONAL LTD</label>
+            </value>
+            <value>
+                <fullName>VSND-COROMANDEL INTERNATIONAL LIMITED</fullName>
+                <default>false</default>
+                <label>VSND-COROMANDEL INTERNATIONAL LIMITED</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

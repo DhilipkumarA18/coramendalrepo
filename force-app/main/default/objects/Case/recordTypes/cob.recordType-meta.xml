@@ -1,0 +1,1507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>cob</fullName>
+    <active>true</active>
+    <businessProcess>COB</businessProcess>
+    <label>cob</label>
+    <picklistValues>
+        <picklist>Cancellation_Reason__c</picklist>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Case_Type__c</picklist>
+        <values>
+            <fullName>Institutional Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MGC Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Order</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cause_of_mismatch__c</picklist>
+        <values>
+            <fullName>Balance is Incorrect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Commodities__c</picklist>
+        <values>
+            <fullName>Ajwain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aonla%2FGooseberry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Apple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arecanut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arhar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bajra</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Beans</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bitter gourd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bittergourd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Black Pepper</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bottlegourd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brinjal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cabbage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Capsicum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cardamom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Carrot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cashewnut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Castor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cauliflower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Celery%2CDill %26 Poppy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chillies %28Green%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cinnamon%2FTejpata</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Citrus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cocoa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coconut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coriander</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cotton %28commercial crops%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cucumber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cumin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Custardapple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elephant Foot Yam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fennel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fenugreek</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garlic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ginger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grapes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grapeseed and Mustard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Groundnut</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guava</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Horse gram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jackfruit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jowar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kiwi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lathyrus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lentil</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Linseed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Litchi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maize</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mango</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Melons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mint %28Mentha%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Muskmelon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Niger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nutmeg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Okra%2FLadyfinger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Papaya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parwal%2FPointedgourd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Passion Fruit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pineapple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pomegranate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potato</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pumpkin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pumpkin%2FSitaphal%2FKaddu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Radish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ragi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Red Chillies %28Dried%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Safflower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saffron</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sapota</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sesamum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Millets</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soybean</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strawberry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sugarcane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunflower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sweet Potato</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tamarind</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tapioca</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tomato</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turmeric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Urad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vanilla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vegetables</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Watermelon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wheat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Complaint_belongs__c</picklist>
+        <values>
+            <fullName>Dealer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Former</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Concern__c</picklist>
+        <values>
+            <fullName>Agronomy issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disease%2FPest Attack</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General information</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nutrient deficiency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Viral Attack</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Crop_Categories__c</picklist>
+        <values>
+            <fullName>Cereals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cereals-Kharif</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cereals-Rabi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fruits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oilseeds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oilseeds-Kharif</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oilseeds-Rabi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plantation Crops</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulses</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulses-Kharif</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pulses-Rabi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Summer Season</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vegetables</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vegetables-Horticultural</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cultivation_Types__c</picklist>
+        <values>
+            <fullName>Fruits</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kharif Season</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plantation crops</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabi Season</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Summer Season</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vegetables</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Document_Type__c</picklist>
+        <values>
+            <fullName>CDG-Customer Credit Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DR-Customer Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DY-Dishonour</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DZ-Payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IT-Interest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RV-Invoice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RW-Debit Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RY-Credit Note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Z3-Adjustment Entry</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Escalation_Level__c</picklist>
+        <values>
+            <fullName>EC1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EC2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EC3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EC4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Financial_Year__c</picklist>
+        <values>
+            <fullName>2020-2021</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2021-2022</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2022-2023</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2023-2024</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Irrigation_Facility__c</picklist>
+        <values>
+            <fullName>Irrigated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rainfed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Irrigation_Method__c</picklist>
+        <values>
+            <fullName>Drip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flood</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>IssueType__c</picklist>
+        <values>
+            <fullName>Depot issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transport issue</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Issue_Analys__c</picklist>
+        <values>
+            <fullName>Drone Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hardware Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Software Issues</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Issue_Type__c</picklist>
+        <values>
+            <fullName>Loss in Transit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Dispatch</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Issue__c</picklist>
+        <values>
+            <fullName>Crop Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discoloured Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired Material</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failing in application %28no result%2Fminimal result%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failing in quality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Floating post application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foreign object</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Granular size issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incharge person related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Packaging problems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Problem in physical parameter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sedimentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Process related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Weight</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solubility%2FUndissolved issue</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>K_Source__c</picklist>
+        <values>
+            <fullName>MOP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SOP</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Nature_of_Problem_Dealer__c</picklist>
+        <values>
+            <fullName>Agronomy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marketing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Nature_of_Problem__c</picklist>
+        <values>
+            <fullName>Agronomy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marketing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Order_Reason_Code__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FSL App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NutriConnect App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail Magic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sigma App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WhatsApp</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Payment_Status__c</picklist>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Period_of_dispute__c</picklist>
+        <values>
+            <fullName>Q1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Q4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Service_Details__c</picklist>
+        <values>
+            <fullName>Account statement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Debit note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Differences in balance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Market issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Material not received</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order dispatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing related issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product availability</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quality related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sample Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scheme related %2F credit note</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ship to party</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Delivery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDS%2FTCS certificate</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Types__c</picklist>
+        <values>
+            <fullName>Advisory Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bentonite Sulphur and Variants</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bio %26 Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A  GROMOR - 20%3A20%3A0%3A13</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A  GroSmart</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A  Gromor 10-26-26</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A  Gromor 15-15-15-09</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A GROMOR - 12-32-16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A GROMOR ULTRA 10-26-26</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A GroShakti</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A GroShakti Plus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A Gromor 28-28-0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complex Fert %3A Paramfos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crop Protection Chemicals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crop Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discoloured Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drone Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired Material</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failing in application %28no result%2Fminimal result%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failing in quality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Device related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Floating post application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foreign object</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fungisides</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Godavari Ultra DAP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Granular size issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gromor _ Godavari DAP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Herbisides</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incharge person related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insecticides</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Micro nutrients and secondary nutrients</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nano DAP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nano Urea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nutriclinic Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Packaging problems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Growth Regulators</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Problem in physical parameter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SND Product 3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SSP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Satellite Crop Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sedimentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Process related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Weight</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solubility%2FUndissolved issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Speciality Nutrients</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Urea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Fertigation - Generic Fertigation fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Fertigation - Speciality fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Fertigation - crop specific Fertigation fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Folia- Generic foliar fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Foliar - Speciality fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WSF Foliar - crop specific foliar fertilizers</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_group__c</picklist>
+        <values>
+            <fullName>A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>C</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>D</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Complex functionality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Existing problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructions not clear</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>User didn%27t attend training</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason__c</picklist>
+        <values>
+            <fullName>Asset or inventory issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failure to Meet Contractual Terms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Eligible Crop Type</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Number of acres is very low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Rejection_Reason__c</picklist>
+        <values>
+            <fullName>Failure in Lab Testing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failure to Meet Contractual Terms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Incorrect Farm Location Data</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Eligible Crop Type</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pricing Discrepancies</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Selected_Plan__c</picklist>
+        <values>
+            <fullName>Complete Crop Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Time Advisory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Online Consultation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Issue_Type__c</picklist>
+        <values>
+            <fullName>Incharge Person Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Packing Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Payment Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quality Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Process Related</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Request_Type__c</picklist>
+        <values>
+            <fullName>Crop Advisory Services</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Sub_Type__c</picklist>
+        <values>
+            <fullName>Bio Procuts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Crop Monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nano Fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NutriClinic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Organic Fertilizers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Others</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specialty Nutrients</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Type__c</picklist>
+        <values>
+            <fullName>Asset Complaint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Basic Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complete Crop Care</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drone Maintenance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Drone Service with Products</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leaf Test</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Time Advisory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Online Consultation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Premium Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Query</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request Field Visit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Request for Demo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Related</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soil Test</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Test</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sub_Type__c</picklist>
+        <values>
+            <fullName>CPC Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fertilizer Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail_Product_Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SND Product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Services Groups</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Feature Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Problem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Question</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Crop__c</picklist>
+        <values>
+            <fullName>Horticultural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seasonal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>manufactured_plant_by__c</picklist>
+        <values>
+            <fullName>C</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

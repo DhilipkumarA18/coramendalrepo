@@ -1,0 +1,254 @@
+<template>
+    <lightning-card title="Service Request Form" icon-name="standard:case">
+        <div class="slds-p-around_medium">
+            <template if:true={isStep1}>
+                <lightning-radio-group name="radioGroup" label="Select The Case Type" options={recordTypesOptions}
+                    value={selectedRecordTypes} onchange={handleRecordTypes} type="radio" required>
+                </lightning-radio-group>
+                </br>
+                <div class="slds-text-align_right">
+                    <lightning-button class="next-button-custom" variant="brand" label="Next" title="Next"
+                        onclick={handleNextClick}>
+                    </lightning-button>
+                </div>
+            </template>
+
+            <template if:true={isStep2}>
+                <div if:true={isLoaded} class="slds-is-relative">
+                    <lightning-spinner alternative-text="Loading" size="large"></lightning-spinner>
+                </div>
+
+                <div style="overflow-x: auto; height: 300px;" class="table-container">
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered"
+                        style="min-width: max-content;">
+                        <thead>
+                            <tr>
+                                <template for:each={masterOrganizedFields} for:item="columnConfig">
+                                    <template for:each={columnConfig.fields} for:item="field">
+                                        <th key={field.key} title={field.helpText}>{field.label}</th>
+                                    </template>
+                                </template>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={rows} for:item="row">
+                                <tr key={row.id}>
+                                    <template for:each={row.columns} for:item="columnConfig">
+                                        <template for:each={columnConfig.fields} for:item="field">
+                                            <td style="width: 200px; min-height: 50px;" key={field.key}>
+                                                <template if:true={field.isText}>
+                                                    <lightning-input id={field.key} key={field.key} label={field.label}
+                                                        variant="label-hidden" type="text"
+                                                        field-name={field.fieldApiName} data-rowid={row.id}
+                                                        data-fieldapi={field.fieldApiName} onchange={handleFieldChange}
+                                                        class="input-visible input-highlight field-value-visible"
+                                                        value={field.value}> </lightning-input>
+                                                </template>
+
+                                                <template if:true={field.isDate}>
+                                                    <lightning-input id={field.key} key={field.key} label={field.label}
+                                                        variant="label-hidden" type="date"
+                                                        field-name={field.fieldApiName} data-rowid={row.id}
+                                                        data-fieldapi={field.fieldApiName} onchange={handleFieldChange}
+                                                        class="input-visible input-highlight field-value-visible"
+                                                        value={field.value}> </lightning-input>
+                                                </template>
+
+                                                <template if:true={field.isNumber}>
+                                                    <lightning-input id={field.key} key={field.key} label={field.label}
+                                                        variant="label-hidden" type="number"
+                                                        field-name={field.fieldApiName} data-rowid={row.id}
+                                                        data-fieldapi={field.fieldApiName} onchange={handleFieldChange}
+                                                        class="input-visible input-highlight field-value-visible"
+                                                        value={field.value}> </lightning-input>
+                                                </template>
+
+                                                <template if:true={field.isTextAreaLong}>
+                                                    <lightning-textarea id={field.key} key={field.key}
+                                                        label={field.label} variant="label-hidden"
+                                                        field-name={field.fieldApiName} data-rowid={row.id}
+                                                        data-fieldapi={field.fieldApiName} onchange={handleFieldChange}
+                                                        class="input-visible input-highlight field-value-visible"
+                                                        value={field.value}> </lightning-textarea>
+                                                </template>
+
+                                                <template if:true={field.isPicklist}>
+                                                    <template if:true={field.isServiceRequestType}>
+                                                        <lightning-combobox id={field.key} key={field.key} required
+                                                            label={field.label} variant="label-hidden"
+                                                            field-name={field.fieldApiName} data-rowid={row.id}
+                                                            data-fieldapi={field.fieldApiName}
+                                                            options={field.picklistOptions} dropdown-alignment="auto"
+                                                            onchange={handleFieldChange} class="input-visible"
+                                                            value={field.value}> </lightning-combobox>
+                                                    </template>
+
+                                                    <template if:true={field.isServiceType}>
+                                                        <lightning-combobox id={field.key} key={field.key} required
+                                                            label={field.label} variant="label-hidden"
+                                                            field-name={field.fieldApiName} data-rowid={row.id}
+                                                            data-fieldapi={field.fieldApiName}
+                                                            options={field.picklistOptions} dropdown-alignment="auto"
+                                                            onchange={handleFieldChange} class="input-visible"
+                                                            value={field.value}> </lightning-combobox>
+                                                    </template>
+
+                                                    <template if:true={field.isServiceSubType}>
+                                                        <lightning-combobox id={field.key} key={field.key}
+                                                            label={field.label} variant="label-hidden"
+                                                            field-name={field.fieldApiName} data-rowid={row.id}
+                                                            data-fieldapi={field.fieldApiName}
+                                                            options={field.picklistOptions} dropdown-alignment="auto"
+                                                            onchange={handleFieldChange} class="input-visible"
+                                                            value={field.value}> </lightning-combobox>
+                                                    </template>
+
+                                                    <template if:true={field.isConcern}>
+                                                        <lightning-combobox id={field.key} key={field.key}
+                                                            label={field.label} variant="label-hidden"
+                                                            field-name={field.fieldApiName} data-rowid={row.id}
+                                                            data-fieldapi={field.fieldApiName}
+                                                            options={field.picklistOptions} dropdown-alignment="auto"
+                                                            onchange={handleFieldChange} class="input-visible"
+                                                            disabled={field.isDisabled} value={field.value}>
+                                                        </lightning-combobox>
+                                                    </template>
+
+
+                                                    <template if:false={field.isServiceRequestType}>
+                                                        <template if:false={field.isServiceType}>
+                                                            <template if:false={field.isServiceSubType}>
+                                                                <template if:false={field.isConcern}>
+                                                                    <lightning-combobox id={field.key} key={field.key}
+                                                                        label={field.label} variant="label-hidden"
+                                                                        field-name={field.fieldApiName}
+                                                                        data-rowid={row.id}
+                                                                        data-fieldapi={field.fieldApiName}
+                                                                        options={field.picklistOptions}
+                                                                        dropdown-alignment="auto"
+                                                                        onchange={handleFieldChange}
+                                                                        class="input-visible" value={field.value}>
+                                                                    </lightning-combobox>
+                                                                </template>
+                                                            </template>
+                                                        </template>
+                                                    </template>
+                                                </template>
+
+                                                <template if:true={field.isLookup}>
+                                                    <template if:true={field.isAccount}>
+                                                        <template if:false={field.isInstitutionalContract}>
+                                                            <template if:false={field.isInstitutionalAccount}>
+                                                                <lightning-record-picker id={field.key} key={field.key}
+                                                                label={field.label} variant="label-hidden"
+                                                                field-name="AccountId" data-rowid={row.id}
+                                                                data-fieldapi="AccountId" object-api-name="Account"
+                                                                placeholder={field.label} filter={filter}
+                                                                matching-info={matchingInfo} display-info={displayInfo}
+                                                                onchange={handleFieldChange} class="input-visible"
+                                                                value={field.value} required> </lightning-record-picker>
+                                                            </template>                                                            
+                                                        </template>
+                                                    </template>
+                                                    <template if:true={field.isInstitutionalAccount}>
+                                                        <template if:true={field.isAccount}>
+                                                                <lightning-record-picker id={field.key} key={field.key}
+                                                                label={field.label} variant="label-hidden"
+                                                                field-name="Institutional_Account__c" data-rowid={row.id}
+                                                                data-fieldapi="Institutional_Account__c" object-api-name="Account"
+                                                                placeholder={field.label} filter={institutionalFilter}
+                                                                matching-info={matchingInfo} display-info={displayInfo}
+                                                                onchange={handleFieldChange}
+                                                                disabled={field.isDisabled}
+                                                                class="input-visible"
+                                                                value={field.value} required> </lightning-record-picker>
+                                                        </template>
+                                                    </template>
+                                                    <template if:true={field.isInstitutionalContract}>
+                                                        <template if:false={field.isAccount}>
+                                                            <lightning-record-picker id={field.key} key={field.key}
+                                                                label={field.label} variant="label-hidden"
+                                                                field-name={field.fieldApiName} data-rowid={row.id}
+                                                                data-fieldapi={field.fieldApiName}
+                                                                object-api-name={field.objectApiName}
+                                                                matching-info={contractMatchingInfo}
+                                                                display-info={contractDisplayInfo}
+                                                                placeholder={field.label} onchange={handleFieldChange}
+                                                                disabled={field.isDisabled}
+                                                                class="input-visible input-highlight field-value-visible"
+                                                                value={field.value}> </lightning-record-picker>
+                                                        </template>
+                                                    </template>
+                                                    <template if:false={field.isAccount}>
+                                                        <template if:false={field.isInstitutionalContract}>
+                                                            <template if:false={field.isInstitutionalAccount}>
+                                                            <lightning-record-picker id={field.key} key={field.key}
+                                                                label={field.label} variant="label-hidden"
+                                                                field-name={field.fieldApiName} data-rowid={row.id}
+                                                                data-fieldapi={field.fieldApiName}
+                                                                object-api-name={field.objectApiName}
+                                                                placeholder={field.label} onchange={handleFieldChange}
+                                                                class="input-visible input-highlight field-value-visible"
+                                                                value={field.value}> </lightning-record-picker>
+                                                                </template>
+                                                        </template>
+                                                    </template>
+                                                </template>
+                                            </td>
+                                        </template>
+                                    </template>
+                                    <td>
+                                        <template if:true={row.isFirst}> <button class="slds-button slds-button_icon" title="Add Row" onclick={addRow}>
+                                                <lightning-icon icon-name="utility:add" size="x-small"
+                                                    alternative-text="Add"></lightning-icon>
+                                            </button>
+                                        </template>
+                                        <template if:false={row.isFirst}>
+                                            <button class="slds-button slds-button_icon" title="Delete Row"
+                                                data-id={row.id} onclick={handleDeleteRow}>
+                                                <lightning-icon icon-name="utility:delete" size="x-small"
+                                                    alternative-text="Delete"></lightning-icon>
+                                            </button>
+                                        </template>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+
+                <template if:true={showUpload}>
+                    <c-cilgd_case-csv-file-upload onshowupload={handleshowUpload}></c-cilgd_case-csv-file-upload>
+                </template>
+
+                <div class="slds-grid slds-grid_align-spread slds-p-top_medium">
+                    <div>
+                        <lightning-button variant="neutral" label="Back" title="Back" onclick={handleBackClick}
+                            class="slds-m-right_x-small">
+                        </lightning-button>
+                    </div>
+                    <div>
+                        <lightning-button variant="neutral" label="Download Index" title="Download Template"
+                            onclick={handleDownloadIndexTemplate} class="slds-m-right_x-small">
+                        </lightning-button>
+                        <lightning-button variant="neutral" label="Download Drone Template" title="Download Template"
+                            onclick={handleDownloadDroneTemplate} class="slds-m-right_x-small">
+                        </lightning-button>
+                        <lightning-button variant="neutral" label="Download NutriClinic Template" title="Download Template"
+                            onclick={handleDownloadNutriClinicTemplate} class="slds-m-right_x-small">
+                        </lightning-button>
+                        <lightning-button variant="neutral" label="Upload Data" title="Upload Data"
+                            onclick={handleUploadData} class="slds-m-right_x-small">
+                        </lightning-button>
+                        <lightning-button variant="neutral" label="Cancel" title="Cancel" onclick={handleCancel}
+                            class="slds-m-right_x-small">
+                        </lightning-button>
+                        <lightning-button variant="brand" label="Save" title="Save" onclick={handleSave}>
+                        </lightning-button>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

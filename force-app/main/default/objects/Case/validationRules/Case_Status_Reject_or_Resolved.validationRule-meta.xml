@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Status_Reject_or_Resolved</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  ISCHANGED(Status),
+  OR(
+    TEXT(PRIORVALUE(Status)) = &apos;Resolved&apos;,
+    TEXT(PRIORVALUE(Status)) = &apos;Rejected&apos;
+  )
+)</errorConditionFormula>
+    <errorMessage>Cannot Change the status</errorMessage>
+</ValidationRule>

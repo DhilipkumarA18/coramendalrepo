@@ -1,0 +1,55 @@
+.input-visible {
+        --slds-c-input-shadow: inset 0 0 0 1px #dddbda;
+        --slds-c-input-color-background: white;
+        --slds-c-input-text-color: #080707;
+        --slds-c-input-spacing-horizontal-start: 0.5rem;
+        --slds-c-input-radius-border: 0.25rem;
+    }
+
+    .field-value-visible .slds-input,
+    .field-value-visible .slds-textarea,
+    .field-value-visible .slds-combobox__input,
+    .field-value-visible .slds-datepicker__input {
+        min-height: 2.5rem;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        line-height: 1.5;
+        color: #0a0a0a !important;
+        background-color: #ffffff !important;
+        border: 1px solid #b0adab !important;
+        box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075) !important;
+    }
+
+    .field-value-visible .slds-input:focus,
+    .field-value-visible .slds-textarea:focus,
+    .field-value-visible .slds-combobox__input:focus,
+    .field-value-visible .slds-datepicker__input:focus {
+        border-color: #1589ee !important;
+        box-shadow: 0 0 3px #0070d2 !important;
+        outline: none;
+    }
+
+    .field-value-visible .slds-textarea {
+        min-height: 4rem;
+    }
+
+    /* Specific styling for different field types */
+    .field-value-visible .slds-combobox__input {
+        padding-right: 2rem; /* Space for dropdown arrow */
+    }
+
+    .field-value-visible .slds-datepicker__input {
+        padding-right: 2.5rem; /* Space for date picker icon */
+    }
+
+    /* Make lookup fields more visible */
+    .field-value-visible .slds-lookup__search-input {
+        min-height: 2.5rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Ensure table cells have proper spacing */
+    .slds-table_cell-buffer td {
+        padding: 0.5rem;
+    }

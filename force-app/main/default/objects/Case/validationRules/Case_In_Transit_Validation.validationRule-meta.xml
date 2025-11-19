@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_In_Transit_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    $RecordType.Name = &quot;NutriClinic_Service&quot;,
+    ISPICKVAL(Status, &quot;In Transit&quot;),
+    OR(
+        ISBLANK( Date_of_Courier__c ),
+        ISBLANK(Tracking_Id__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Please fill the Fill Courier, and Tracking Id.</errorMessage>
+</ValidationRule>

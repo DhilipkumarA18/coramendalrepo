@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Required_Fields_Before_Going_In_Transt</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status, &quot;In Transit&quot;),
+				ISPICKVAL(Service_Type__c, &quot;Leaf Test&quot;) || ISPICKVAL(Service_Type__c, &quot;Soil Test&quot;),
+    OR(
+        ISBLANK(Tracking_Id__c),
+        ISBLANK(Date_of_Courier__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Date Of Courier Service And Tracking Id Must Be Filled Before Going To In-Transit Status</errorMessage>
+</ValidationRule>

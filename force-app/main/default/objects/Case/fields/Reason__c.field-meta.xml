@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason__c</fullName>
+    <label>Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Non-Eligible Crop Type</fullName>
+                <default>false</default>
+                <label>Non-Eligible Crop Type</label>
+            </value>
+            <value>
+                <fullName>Number of acres is very low</fullName>
+                <default>false</default>
+                <label>Number of acres is very low</label>
+            </value>
+            <value>
+                <fullName>Asset or inventory issue</fullName>
+                <default>false</default>
+                <label>Asset or inventory issue</label>
+            </value>
+            <value>
+                <fullName>Failure to Meet Contractual Terms</fullName>
+                <default>false</default>
+                <label>Failure to Meet Contractual Terms</label>
+            </value>
+            <value>
+                <fullName>Billing Issue</fullName>
+                <default>false</default>
+                <label>Billing Issue</label>
+            </value>
+            <value>
+                <fullName>Legal Inquiry</fullName>
+                <default>false</default>
+                <label>Legal Inquiry</label>
+            </value>
+            <value>
+                <fullName>Feedback/Complaint</fullName>
+                <default>false</default>
+                <label>Feedback/Complaint</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>true</default>
+                <label>Others</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Cancelled</controllingFieldValue>
+            <valueName>Billing Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancelled</controllingFieldValue>
+            <valueName>Legal Inquiry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancelled</controllingFieldValue>
+            <valueName>Feedback/Complaint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancelled</controllingFieldValue>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Non-Eligible Crop Type</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Number of acres is very low</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Asset or inventory issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Rejected</controllingFieldValue>
+            <valueName>Failure to Meet Contractual Terms</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

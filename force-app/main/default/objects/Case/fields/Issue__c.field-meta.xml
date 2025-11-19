@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Issue__c</fullName>
+    <label>Issue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Discoloured Product</fullName>
+                <default>false</default>
+                <label>Discoloured Product</label>
+            </value>
+            <value>
+                <fullName>Packaging problems</fullName>
+                <default>false</default>
+                <label>Packaging problems</label>
+            </value>
+            <value>
+                <fullName>Problem in physical parameter</fullName>
+                <default>false</default>
+                <label>Problem in physical parameter</label>
+            </value>
+            <value>
+                <fullName>Short Weight</fullName>
+                <default>false</default>
+                <label>Short Weight</label>
+            </value>
+            <value>
+                <fullName>Floating post application</fullName>
+                <default>false</default>
+                <label>Floating post application</label>
+            </value>
+            <value>
+                <fullName>Foreign object</fullName>
+                <default>false</default>
+                <label>Foreign object</label>
+            </value>
+            <value>
+                <fullName>Failing in quality</fullName>
+                <default>false</default>
+                <label>Failing in quality</label>
+            </value>
+            <value>
+                <fullName>Failing in application (no result/minimal result)</fullName>
+                <default>false</default>
+                <label>Failing in application (no result/minimal result)</label>
+            </value>
+            <value>
+                <fullName>Sedimentation</fullName>
+                <default>false</default>
+                <label>Sedimentation</label>
+            </value>
+            <value>
+                <fullName>Expired Material</fullName>
+                <default>false</default>
+                <label>Expired Material</label>
+            </value>
+            <value>
+                <fullName>Solubility/Undissolved issue</fullName>
+                <default>false</default>
+                <label>Solubility/Undissolved issue</label>
+            </value>
+            <value>
+                <fullName>Crop Related</fullName>
+                <default>false</default>
+                <label>Crop Related</label>
+            </value>
+            <value>
+                <fullName>Granular size issue</fullName>
+                <default>false</default>
+                <label>Granular size issue</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Payment related</fullName>
+                <default>false</default>
+                <label>Payment related</label>
+            </value>
+            <value>
+                <fullName>Incharge person related</fullName>
+                <default>false</default>
+                <label>Incharge person related</label>
+            </value>
+            <value>
+                <fullName>Service Process related</fullName>
+                <default>false</default>
+                <label>Service Process related</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Discoloured Product</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Packaging problems</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Problem in physical parameter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Short Weight</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Floating post application</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Foreign object</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Failing in quality</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Failing in application (no result/minimal result)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Sedimentation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Expired Material</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Solubility/Undissolved issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Crop Related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Granular size issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <controllingFieldValue>Services</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services</controllingFieldValue>
+            <valueName>Payment related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services</controllingFieldValue>
+            <valueName>Incharge person related</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Services</controllingFieldValue>
+            <valueName>Service Process related</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

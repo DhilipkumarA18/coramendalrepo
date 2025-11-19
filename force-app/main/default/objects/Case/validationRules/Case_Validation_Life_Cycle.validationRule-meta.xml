@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Validation_Life_Cycle</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(
+    AND(
+        ISPICKVAL(Status, &quot;Rejected&quot;),
+        ISBLANK(Remark__c)
+    ),
+    AND(
+        ISPICKVAL(Status, &quot;Cancelled&quot;),
+        ISBLANK(Remark__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>If the Status is Rejected or Canceled, a reason for rejecting or canceling the case must be provided. Please specify a Remark. The Remarks field must be filled.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Back_Tracking_of_Satellite_Monitoring</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+$RecordType.DeveloperName = &quot;Satellite_Monitoring&quot;,
+NOT(ISNEW()),
+ISCHANGED(Status),
+
+OR(
+/* Created → Can only move to Assigned */
+AND(
+TEXT(PRIORVALUE(Status)) = &quot;Created&quot;,
+TEXT(Status) &lt;&gt; &quot;Assigned&quot;
+),
+
+/* Assigned → Can only move to In Progress */
+AND(
+TEXT(PRIORVALUE(Status)) = &quot;Assigned&quot;,
+TEXT(Status) &lt;&gt; &quot;In Progress&quot;
+),
+
+/* In Progress → Can only move to Report Generated */
+AND(
+TEXT(PRIORVALUE(Status)) = &quot;In Progress&quot;,
+TEXT(Status) &lt;&gt; &quot;Report Generated&quot;
+),
+
+/* Report Generated → Can only move to Completed */
+AND(
+TEXT(PRIORVALUE(Status)) = &quot;Report Generated&quot;,
+TEXT(Status) &lt;&gt; &quot;Completed&quot;
+),
+
+/* Prevent Completed, Cancelled, or Rejected from moving anywhere */
+AND(
+OR(
+TEXT(PRIORVALUE(Status)) = &quot;Completed&quot;,
+TEXT(PRIORVALUE(Status)) = &quot;Cancelled&quot;,
+TEXT(PRIORVALUE(Status)) = &quot;Rejected&quot;
+),
+TEXT(Status) &lt;&gt; TEXT(PRIORVALUE(Status))
+)
+)
+)</errorConditionFormula>
+    <errorMessage>Back Tracking Of The Case Status Is Not Allowed</errorMessage>
+</ValidationRule>

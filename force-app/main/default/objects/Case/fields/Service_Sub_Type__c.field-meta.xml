@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Sub_Type__c</fullName>
+    <label>Service Sub-Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Service_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Fertilizers</fullName>
+                <default>false</default>
+                <label>Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Specialty Nutrients</fullName>
+                <default>false</default>
+                <label>Specialty Nutrients</label>
+            </value>
+            <value>
+                <fullName>Organic Fertilizers</fullName>
+                <default>false</default>
+                <label>Organic Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Bio Procuts</fullName>
+                <default>false</default>
+                <label>Bio Procuts</label>
+            </value>
+            <value>
+                <fullName>Nano Fertilizers</fullName>
+                <default>false</default>
+                <label>Nano Fertilizers</label>
+            </value>
+            <value>
+                <fullName>Drone</fullName>
+                <default>false</default>
+                <label>Drone</label>
+            </value>
+            <value>
+                <fullName>NutriClinic</fullName>
+                <default>false</default>
+                <label>NutriClinic</label>
+            </value>
+            <value>
+                <fullName>Crop Monitoring</fullName>
+                <default>false</default>
+                <label>Crop Monitoring</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>NanoDAP</fullName>
+                <default>false</default>
+                <label>NanoDAP</label>
+            </value>
+            <value>
+                <fullName>NanoUrea</fullName>
+                <default>false</default>
+                <label>NanoUrea</label>
+            </value>
+            <value>
+                <fullName>Others</fullName>
+                <default>false</default>
+                <label>Others</label>
+            </value>
+            <value>
+                <fullName>Basic Package</fullName>
+                <default>false</default>
+                <label>Basic Package</label>
+            </value>
+            <value>
+                <fullName>Full Package</fullName>
+                <default>false</default>
+                <label>Full Package</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Drone Service with Products</controllingFieldValue>
+            <valueName>NanoDAP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone Service with Products</controllingFieldValue>
+            <valueName>NanoUrea</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone Service with Products</controllingFieldValue>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <controllingFieldValue>Service Related</controllingFieldValue>
+            <valueName>Others</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Drone Service</controllingFieldValue>
+            <valueName>None</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <valueName>Fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <valueName>Specialty Nutrients</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <valueName>Organic Fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <valueName>Bio Procuts</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product Related</controllingFieldValue>
+            <valueName>Nano Fertilizers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Related</controllingFieldValue>
+            <valueName>Drone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Related</controllingFieldValue>
+            <valueName>NutriClinic</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service Related</controllingFieldValue>
+            <valueName>Crop Monitoring</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Soil Test</controllingFieldValue>
+            <valueName>Basic Package</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Soil Test</controllingFieldValue>
+            <controllingFieldValue>Leaf Test</controllingFieldValue>
+            <valueName>Full Package</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

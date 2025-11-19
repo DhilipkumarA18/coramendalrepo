@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Status_To_SamplePaymentCollect</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    $RecordType.DeveloperName = &quot;NutriClinic_Service&quot;,
+    NOT(ISNEW()), /* Applies only to updates */
+    ISCHANGED(Status), /* Only trigger when Status changes */
+    
+    /* Only trigger when moving to &quot;Sample &amp; Payment Collected&quot; */
+    ISPICKVAL(Status, &quot;Sample &amp; Payment Collected&quot;),
+    
+    /* Prevent the change if any of the required conditions isn&apos;t met */
+    OR(
+        NOT(ISPICKVAL(Payment_Status__c, &quot;Success&quot;)), /* Check if payment status is not &quot;Success&quot; */
+        NOT(Sample_Collected_by_Pilot__c)
+    )
+)</errorConditionFormula>
+    <errorMessage>Payment Must Be Collected And The Sample must be Collected by the Pilot</errorMessage>
+</ValidationRule>
