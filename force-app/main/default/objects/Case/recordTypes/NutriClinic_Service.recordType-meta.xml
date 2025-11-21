@@ -1378,6 +1378,10 @@
     <picklistValues>
         <picklist>Service_Sub_Type__c</picklist>
         <values>
+            <fullName>150 Nutri Clinic Test</fullName>
+            <default>false</default>
+        </values>
+        <values>
             <fullName>Basic Package</fullName>
             <default>false</default>
         </values>

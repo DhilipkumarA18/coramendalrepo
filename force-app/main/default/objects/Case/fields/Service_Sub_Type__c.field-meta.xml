@@ -82,6 +82,11 @@
                 <default>false</default>
                 <label>Full Package</label>
             </value>
+            <value>
+                <fullName>150 Nutri Clinic Test</fullName>
+                <default>false</default>
+                <label>150 Nutri Clinic Test</label>
+            </value>
         </valueSetDefinition>
         <valueSettings>
             <controllingFieldValue>Drone Service with Products</controllingFieldValue>
@@ -141,6 +146,10 @@
             <controllingFieldValue>Soil Test</controllingFieldValue>
             <controllingFieldValue>Leaf Test</controllingFieldValue>
             <valueName>Full Package</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Soil Test</controllingFieldValue>
+            <valueName>150 Nutri Clinic Test</valueName>
         </valueSettings>
     </valueSet>
 </CustomField>
